@@ -1,0 +1,7 @@
+{
+  "name": "AI nhận diện món ăn, tính calo tức thì",
+  "description": "Một trợ lý dinh dưỡng được hỗ trợ bởi trí tuệ nhân tạo (AI) có khả năng nhận diện món ăn từ hình ảnh, tính toán lượng calo và các thành phần dinh dưỡng (macros), phân tích bữa ăn dựa trên mục tiêu của bạn và đưa ra các gợi ý cá nhân hóa. Bạn có thể theo dõi chế độ ăn uống, nhận nhắc nhở thông minh và luôn kiểm soát mục tiêu sức khỏe của mình nhờ vào những phân tích chuyên sâu từ AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
